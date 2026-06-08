@@ -37,3 +37,4 @@ python python\main.py
 
 - The current terminal session may need to be restarted before `git` is available by plain command name.
 - Git is installed at `C:\Program Files\Git\cmd\git.exe`.
+- This line was added on the `demo/learn-branch` branch to demonstrate branching and merging.
