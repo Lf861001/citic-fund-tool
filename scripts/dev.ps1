@@ -1,0 +1,7 @@
+Write-Host "Frontend:"
+Write-Host "  cd web"
+Write-Host "  npm install"
+Write-Host "  npm run dev"
+Write-Host ""
+Write-Host "Python:"
+Write-Host "  python python\\main.py"
